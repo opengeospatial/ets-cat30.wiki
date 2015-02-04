@@ -17,7 +17,7 @@ There are several options for executing the test suite.
 
 #### 1. OGC test harness
 
-Use [TEAMengine](https://github.com/opengeospatial/teamengine), the official OGC test harness. The latest test suite release should be available at the [beta testing facility](http://cite.opengeospatial.org/te2/). You can also [build and deploy](https://github.com/opengeospatial/teamengine) the test harness yourself.
+Use [TEAMengine](https://github.com/opengeospatial/teamengine), the official OGC test harness. The latest test suite release should be available at the [beta testing facility](http://cite.opengeospatial.org/te2/). You can also [build and deploy](https://github.com/opengeospatial/teamengine) the test harness yourself and use a local installation.
 
 #### 2. Integrated development environment (IDE)
 Use a Java IDE such as Eclipse, NetBeans, or IntelliJ.
