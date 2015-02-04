@@ -5,8 +5,8 @@ This page identifies possible issues (errors, ambiguities, etc.) in the relevant
 ### OGC 12-176r5
 
 #### 01. OpenSearch autodiscovery
-The "[autodiscovery](http://www.opensearch.org/Specifications/OpenSearch/1.1#Autodiscovery)" facility in OpenSearch recommends inserting link elements into search results, but this is not what is addressed in 6.5.6.2. Instead, it inserts a link in the capabilities document using an ill-suited ows:Contraint element.
-Better to just follow the OpenSearch spec here by adding an atom:link element as suggested:
+The "[autodiscovery](http://www.opensearch.org/Specifications/OpenSearch/1.1#Autodiscovery)" facility in OpenSearch recommends inserting link elements into search results, but this is not what is described in 6.5.6.2. Instead, it inserts a link in the capabilities document using an ill-suited ows:Contraint element.
+It would be much better to just follow the OpenSearch spec here by adding an atom:link element as suggested so OpenSearch clients can easily find it (//atom:link[@rel="search"]).
 
 ```xml
 <ExtendedCapabilities xmlns="http://www.opengis.net/ows/2.0" xmlns:atom="http://www.w3.org/2005/Atom">
@@ -16,5 +16,12 @@ Better to just follow the OpenSearch spec here by adding an atom:link element as
     title="CSW 3.0 service" />
 </ExtendedCapabilities> 
 ```
+
+#### 02. Unregistered media type: application/opensearchdescription+xml
+Requirement-025 states that entities shall conform to a registered Internet media type. However, the one proposed for OpenSearch description documents does **not** appear in the [IANA media type register](http://www.iana.org/assignments/media-types/) and probably never will. As stipulated in [RFC 6838](http://tools.ietf.org/html/rfc6838#section-3.1), only a recognized standards-related organization can request a media type in the standards tree. The vendor tree is not so restrictive--even a third party can register a type on behalf of someone else. 
+
+The following media type is suggested as an alternative (perhaps registered by the OGC?):
+`application/vnd.a9.opensearchdescription+xml`
+
 
 
