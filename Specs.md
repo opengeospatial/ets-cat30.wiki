@@ -20,7 +20,7 @@ The "[autodiscovery](http://www.opensearch.org/Specifications/OpenSearch/1.1#Aut
 ```
 
 #### 02. Unregistered media type: application/opensearchdescription+xml
-Requirement-025 states that entities shall conform to a registered Internet media type. However, the one proposed for OpenSearch description documents does **not** appear in the [IANA media type register](http://www.iana.org/assignments/media-types/) and probably never will. As stipulated in [RFC 6838](http://tools.ietf.org/html/rfc6838#section-3.1), only a recognized standards-related organization can request a media type in the standards tree. The vendor tree is not so restrictive--even a third party can register a type on behalf of someone else. 
+Requirement-021 ascribes the media type "application/opensearchdescription+xml" to OpenSearch description documents, but this conflicts with Requirement-025 which states that entities shall conform to a registered Internet media type. In fact, there is no entry for it (the request been "pending" for many years) in the [IANA media type register](http://www.iana.org/assignments/media-types/) and there probably never will be. As stipulated in [RFC 6838](http://tools.ietf.org/html/rfc6838#section-3.1), only a recognized standards-related organization can request a media type in the standards tree. The vendor tree is not so restrictive--even a third party can register a type on behalf of someone else. 
 
 The following media type is suggested as an alternative (perhaps it can be registered by the OGC?):
 `application/vnd.a9.opensearchdescription+xml`
