@@ -2,6 +2,9 @@
 
 This page identifies possible issues (errors, ambiguities, etc.) in the relevant specifications that affect implementation or test development.
 
+* [OGC 12-176r5](https://portal.opengeospatial.org/files/?artifact_id=61521&version=1): _OGC Catalogue Services 3.0 Specification - HTTP Protocol Binding_
+
+
 ### OGC 12-176r5
 
 #### 01. OpenSearch autodiscovery
