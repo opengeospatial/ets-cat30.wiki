@@ -8,7 +8,7 @@ This page identifies possible issues (errors, ambiguities, etc.) in the relevant
 ### OGC 12-176r5
 
 #### 01. OpenSearch autodiscovery
-The "[autodiscovery](http://www.opensearch.org/Specifications/OpenSearch/1.1#Autodiscovery)" facility in OpenSearch recommends inserting link elements into search results, but this is not what is described in 6.5.6.2. Instead, it inserts a link in the capabilities document using an ill-suited ows:Contraint element in the context of the GetRecords operation. It would be much better to just follow the OpenSearch spec here by adding an atom:link element as suggested so OpenSearch clients can easily find it (//atom:link[@rel="search"]).
+The "[autodiscovery](http://www.opensearch.org/Specifications/OpenSearch/1.1#Autodiscovery)" facility in OpenSearch recommends inserting link elements into search results, but this is not what is described in 6.5.6.2. Instead, it inserts a link in the capabilities document using an ill-suited ows:Contraint element in the context of the GetRecords operation. It would be much better to just follow the OpenSearch spec here by adding an atom:link element as suggested so OpenSearch clients can easily find it just as if it occurred in search results (//atom:link[@rel="search"]).
 
 ```xml
 <ExtendedCapabilities xmlns="http://www.opengis.net/ows/2.0" xmlns:atom="http://www.w3.org/2005/Atom">
@@ -25,5 +25,8 @@ Requirement-021 ascribes the media type "application/opensearchdescription+xml" 
 The following media type is suggested as an alternative (perhaps it can be registered by the OGC?):
 `application/vnd.a9.opensearchdescription+xml`
 
+#### 03. Status code of resource not found
+Requirement-127 prescribes an exception report in the event that there is no record matching a given identifier. But no status code is indicated; the default mapping to 400 (Bad Request) isn't quite right as the request itself is valid. The universal convention for such as situation is [404 (Not Found)](https://tools.ietf.org/html/rfc7231#section-6.5.4):
 
+> The 404 (Not Found) status code indicates that the origin server did not find a current representation for the target resource or is not willing to disclose that one exists.
 
