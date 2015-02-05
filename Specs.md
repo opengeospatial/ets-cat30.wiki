@@ -25,7 +25,7 @@ Requirement-021 ascribes the media type "application/opensearchdescription+xml" 
 The following media type is suggested as an alternative (perhaps it can be registered by the OGC?):
 `application/vnd.a9.opensearchdescription+xml`
 
-#### 03. Status code of resource not found
+#### 03. Status code if resource not found
 Requirement-127 prescribes an exception report in the event that there is no record matching a given identifier. But no status code is indicated; the default mapping to 400 (Bad Request) isn't quite right as the request itself is valid. The universal convention for such as situation is [404 (Not Found)](https://tools.ietf.org/html/rfc7231#section-6.5.4):
 
 > The 404 (Not Found) status code indicates that the origin server did not find a current representation for the target resource or is not willing to disclose that one exists.
