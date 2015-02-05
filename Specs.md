@@ -26,7 +26,7 @@ The following media type is suggested as an alternative (perhaps it can be regis
 `application/vnd.a9.opensearchdescription+xml`
 
 #### 03. GetRecordById: Status code if resource not found
-Requirement-141 prescribes an exception report in the event that there is no record matching a given identifier; however, the status code 400 (Bad Request) isn't quite right as the request itself is valid (i.e the request is accepted and processed). The universal convention for such as situation is [404 (Not Found)](https://tools.ietf.org/html/rfc7231#section-6.5.4):
+Requirement-141 prescribes an exception report in the event that there is no record matching a given identifier; however, the status code 400 (Bad Request) isn't quite right as the request itself is valid (i.e. the request is accepted and processed). The universal convention for such an outcome is [404 (Not Found)](https://tools.ietf.org/html/rfc7231#section-6.5.4):
 
 > The 404 (Not Found) status code indicates that the origin server did not find a current representation for the target resource or is not willing to disclose that one exists.
 
