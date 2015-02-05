@@ -8,7 +8,7 @@ Table 1: Test coverage
 
 | Conformance class | Package | Test classes |
 |:-------------|:-----------|:---------|
-| Basic-Catalogue | org.opengis.cite.cat30.basic | OGCWebServiceTests |
+| Basic-Catalogue | org.opengis.cite.cat30.basic | GetCapabilitiesTests <br/> GetRecordByIdTests |
 | OpenSearch | org.opengis.cite.cat30.opensearch | OpenSearchDescriptionTests |
 
 
