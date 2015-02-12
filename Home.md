@@ -25,7 +25,7 @@ Clone the repository and build the project.
 
 Set the main class to run: `org.opengis.cite.cat30.TestNGController`
 
-Arguments: The first argument (optional) must refer to an XML properties file containing the required test run argument (a reference to a CSW 3.0 capabilities document). If not specified, the file located at `${user.home}/test-run-props.xml` will be used.
+Arguments: The first argument must refer to an XML properties file containing the required test run argument (a reference to a CSW 3.0 capabilities document). If not specified, the default location at `${user.home}/test-run-props.xml` will be used.
    
 You can modify the sample file in src/main/config/test-run-props.xml
 
