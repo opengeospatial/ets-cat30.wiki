@@ -1,6 +1,6 @@
 ## Specification issues
 
-This page identifies possible issues (errors, ambiguities, etc.) in the relevant specifications that affect implementation or test development.
+This page identifies possible issues (errors, ambiguities, etc.) in the relevant specifications that affect implementation or test development. These can be regarded as candidate change requests.
 
 * [OGC 12-176r5](https://portal.opengeospatial.org/files/?artifact_id=61521&version=1): _OGC Catalogue Services 3.0 Specification - HTTP Protocol Binding_
 
