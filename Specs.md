@@ -8,7 +8,7 @@ This page identifies possible issues (errors, ambiguities, etc.) in the relevant
 ### OGC 12-176r5
 
 #### 01. OpenSearch autodiscovery
-The "[autodiscovery](http://www.opensearch.org/Specifications/OpenSearch/1.1#Autodiscovery)" facility in OpenSearch recommends inserting link elements into search results, but this is not what is described in 6.5.6.2. Instead, it inserts a link in the capabilities document using an ill-suited ows:Contraint element in the context of the GetRecords operation. It would be much better to just follow the OpenSearch spec here by adding an atom:link element as suggested so OpenSearch clients can easily find it just as if it occurred in search results (//atom:link[@rel="search"]).
+The "[autodiscovery](http://www.opensearch.org/Specifications/OpenSearch/1.1#Autodiscovery)" facility in OpenSearch recommends inserting link elements into search results, but this is not what is described in 6.5.6.2. Instead, it inserts a link in the capabilities document using an ill-suited ows:Contraint element in the context of the GetRecords operation. It would be much better to just follow the OpenSearch spec here by adding an atom:link element so OpenSearch clients can easily find it just as if it occurred in search results (//atom:link[@rel="search"]) as suggested in the OS 1.1 spec.
 
 ```xml
 <ExtendedCapabilities xmlns="http://www.opengis.net/ows/2.0" xmlns:atom="http://www.w3.org/2005/Atom">
