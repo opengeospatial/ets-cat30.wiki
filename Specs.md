@@ -33,5 +33,7 @@ Requirement-141 prescribes an exception report in the event that there is no rec
 #### 04. Default KVP namespace not specified
 Table 19 states: "Only if no qualified name is used the NAMESPACE parameter can be omitted. In this case all elements are in the default namespace." Is the default namespace "http://www.opengis.net/cat/csw/3.0"? Does this then imply that typeNames=Record appearing without the namespace parameter is valid in a KVP query?
 
+**NOTE:** The default namespace is the target namespace of the default output schema ("http://www.opengis.net/cat/csw/3.0").
+
 #### 05. SearchStatus element provides no status info
 The SearchStatus element is required in GetRecordsResponse. However, it contains only a `timestamp` attribute; there is a `status` attribute on SearchResults. Either put the status attribute on SearchStatus or remove SearchStatus altogether (push the timestamp attribute up to GetRecordsResponse or move it to SearchResults).
