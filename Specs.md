@@ -35,5 +35,9 @@ Table 19 states: "Only if no qualified name is used the NAMESPACE parameter can 
 
 **NOTE:** The default namespace is the target namespace of the default output schema ("http://www.opengis.net/cat/csw/3.0").
 
-#### 05. SearchStatus element provides no status info
+#### 05. Lexical form of namespace parameter value
+In Table 19 the lexical representation of the namespace parameter is given as `xmlns([prefix=]namespace-url)`.
+However, the examples in cl. 7.3.4.1 do not agree with this scheme. Table 19 is taken to be authoritative (it seems to be based on the [XPointer xmlns scheme](http://www.w3.org/TR/xptr-xmlns/)).
+
+#### 06. SearchStatus element provides no status info
 The SearchStatus element is required in GetRecordsResponse. However, it contains only a `timestamp` attribute; there is a `status` attribute on SearchResults. Either put the status attribute on SearchStatus or remove SearchStatus altogether (push the timestamp attribute up to GetRecordsResponse or move it to SearchResults).
