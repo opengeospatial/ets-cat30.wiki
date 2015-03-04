@@ -47,6 +47,6 @@ According to Requirement-031:
 
 > "The ows:BoundingBox element shall be used to express the spatial extent of a csw:Record record." 
 
-The @crs attribute must provide a CRS reference since no default is declared and it cannot be inferred from a broader context.
+The @crs attribute must provide a CRS reference since no default is declared and it cannot be inferred from a broader context. The URI value presumably identifies a supported CRS.
 
 **Note**: It is possible to substitute ows:WGS84BoundingBox for ows:BoundingBox
