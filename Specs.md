@@ -41,3 +41,12 @@ However, the examples in cl. 7.3.4.1 do not agree with this scheme. Table 19 is 
 
 #### 06. SearchStatus element provides no status info
 The SearchStatus element is required in GetRecordsResponse. However, it contains only a `timestamp` attribute; there is a `status` attribute on SearchResults. Either put the status attribute on SearchStatus or remove SearchStatus altogether (push the timestamp attribute up to GetRecordsResponse or move it to SearchResults).
+
+#### 07. CRS reference
+According to Requirement-031: 
+
+> "The ows:BoundingBox element shall be used to express the spatial extent of a csw:Record record." 
+
+The @crs attribute must provide a CRS reference since no default is declared and it cannot be inferred from a broader context.
+
+**Note**: It is possible to substitute ows:WGS84BoundingBox for ows:BoundingBox
