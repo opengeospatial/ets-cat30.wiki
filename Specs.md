@@ -49,4 +49,4 @@ According to Requirement-031:
 
 The @crs attribute must provide a CRS reference since no default is declared and it cannot be inferred from a broader context. The URI value presumably identifies a supported CRS.
 
-**Note**: It is possible to substitute ows:WGS84BoundingBox for ows:BoundingBox
+**Note**: It is possible to substitute ows:WGS84BoundingBox for ows:BoundingBox (the applicable CRS in this case is `http://www.opengis.net/def/crs/OGC/1.3/CRS84`).
