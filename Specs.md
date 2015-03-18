@@ -19,6 +19,9 @@ The "[autodiscovery](http://www.opensearch.org/Specifications/OpenSearch/1.1#Aut
 </ExtendedCapabilities> 
 ```
 
+A __base URL__ is defined as a "URL prefix to which parameters are appended to form a valid request" (4.1).
+However, this is not necessarily distinct--there is one for every implemented service request that accepts a GET request. So "the" base URL mentioned in `Requirement-008` is ambiguous; since it occurs in the context of obtaining service metadata, the relevant base URL is taken to be the one corresponding to the (mandatory) GET method binding for the GetCapabilities request.
+
 #### 02. Unregistered media type: application/opensearchdescription+xml
 Requirement-021 ascribes the media type "application/opensearchdescription+xml" to OpenSearch description documents, but this conflicts with Requirement-025 which states that entities shall conform to a registered Internet media type. In fact, there is no entry for it (the request been "pending" for many years) in the [IANA media type register](http://www.iana.org/assignments/media-types/) and there probably never will be. As stipulated in [RFC 6838](http://tools.ietf.org/html/rfc6838#section-3.1), only a recognized standards-related organization can request a media type in the standards tree. The vendor tree is not so restrictive--even a third party can register a type on behalf of someone else. 
 
