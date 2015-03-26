@@ -53,3 +53,9 @@ According to Requirement-031:
 The @crs attribute must provide a CRS reference since no default is declared and it cannot be inferred from a broader context. The URI value presumably identifies a supported CRS.
 
 **Note**: It is possible to substitute ows:WGS84BoundingBox for ows:BoundingBox (the applicable CRS in this case is `http://www.opengis.net/def/crs/OGC/1.3/CRS84`).
+
+#### 08. Representing bounding boxes in Atom feeds 
+In OGC 10-032r8, ATC A.3 doesn't specify how envelopes are represented in the response. Tables 4 and 7 suggest that a [GeoRSS](http://www.georss.org/) element is expected, but the actual encoding (Simple or GML) is unspecified. Either of the following is acceptable:
+
+* georss:box (EPSG 4326)
+* georss:where/gml:Envelope (any CRS)
