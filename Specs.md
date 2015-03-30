@@ -63,8 +63,8 @@ In OGC 10-032r8, ATC A.3 doesn't specify how envelopes are represented in the re
 #### 09. Mapping search terms to text fields
 Table 6 declares that the "q" parameter is a list of terms "that are used to search all text fields in a catalogue record." The appropriate fields are not identified. In OGC 10-032r8 (_OGC OpenSearch Geo and Time Extensions_), Table 4 indicates that the `searchTerms` parameter shall apply to the following Dublin Core and Atom elements:
 
-* dc:title (atom:title)
-* dc:description (atom:summary)
-* dc:subject (atom:category)
+* dc:title | atom:title
+* dc:description (dct:abstract) | atom:summary
+* dc:subject | atom:category
 
 The same mappings presumably apply to CSW text searches.
