@@ -60,8 +60,8 @@ In OGC 10-032r8, ATC A.3 doesn't specify how envelopes are represented in the re
 * georss:box (EPSG 4326)
 * georss:where/{http://www.opengis.net/gml}Envelope (any CRS)
 
-#### 08. Mapping search terms to text fields in CSW records
-Table 6 declares that the "q" parameter is a list of terms "that are used to search all text fields in a catalogue record." The relevant fields are not identified. In OGC 10-032r8 (_OGC OpenSearch Geo and Time Extensions_), Table 4 indicates that the `searchTerms` parameter shall apply to the following Dublin Core elements:
+#### 09. Mapping search terms to text fields in CSW records
+Table 6 declares that the "q" parameter is a list of terms "that are used to search all text fields in a catalogue record." The appropriate fields are not identified. In OGC 10-032r8 (_OGC OpenSearch Geo and Time Extensions_), Table 4 indicates that the `searchTerms` parameter shall apply to the following Dublin Core elements:
 
 * dc:title
 * dc:description
