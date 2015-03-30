@@ -58,4 +58,13 @@ The @crs attribute must provide a CRS reference since no default is declared and
 In OGC 10-032r8, ATC A.3 doesn't specify how envelopes are represented in the response. Tables 4 and 7 suggest that a [GeoRSS](http://www.georss.org/) element is expected, but the actual encoding (Simple or GML) is unspecified. Either of the following is acceptable:
 
 * georss:box (EPSG 4326)
-* georss:where/gml:Envelope (any CRS)
+* georss:where/{http://www.opengis.net/gml}Envelope (any CRS)
+
+#### 08. Mapping search terms to text fields in CSW records
+Table 6 declares that the "q" parameter is a list of terms "that are used to search all text fields in a catalogue record." The relevant fields are not identified. In OGC 10-032r8 (_OGC OpenSearch Geo and Time Extensions_), Table 4 indicates that the `searchTerms` parameter shall apply to the following Dublin Core elements:
+
+* dc:title
+* dc:description
+* dc:subject
+
+The same mappings presumably apply to CSW text searches.
