@@ -34,7 +34,7 @@ You can modify the sample file in src/main/config/test-run-props.xml
 <!DOCTYPE properties SYSTEM "http://java.sun.com/dtd/properties.dtd">
 <properties version="1.0">
   <comment>Test run arguments (ets-cat30)</comment>
-  <entry key="iut">http://demo.pycsw.org/cite/csw?service=CSW&amp;request=GetCapabilities</entry>
+  <entry key="iut">https://demo.pycsw.org/cite/csw?service=CSW&amp;request=GetCapabilities</entry>
 </properties>
 ```
 
